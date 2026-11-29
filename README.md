@@ -30,10 +30,10 @@ I am currently an Electrical Engineering student at UBC with a minor in Computer
 ## 🛠️ Technical skills
 
 **Languages**  
-Python, Java, TypeScript, JavaScript, SQL, C/C++, Kotlin, HTML/CSS, MATLAB, RISC-V Assembly, SystemVerilog
+Python, Java, TypeScript, JavaScript, SQL, C/C++, Kotlin, HTML/CSS, MATLAB, RISC-V, Assembly, SystemVerilog
 
 **Frameworks/Libraries**  
-React, Next.js, Pandas, NumPy, Scikit-learn, PyTorch, FastAPI, JUnit
+React, Next.js, Pandas, NumPy, Scikit-learn, PyTorch, FastAPI, JUnit, Java Swing
 
 **Databases**  
 PostgreSQL, MongoDB
