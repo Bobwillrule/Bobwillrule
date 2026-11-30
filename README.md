@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I’m Hugo Chen 👋
+# Hi, I’m Hugo Chen 
 
 ** Electrical Engineering Major · Computer Science Minor @ UBC **
 
