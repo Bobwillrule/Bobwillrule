@@ -43,3 +43,12 @@ OpenAI Codex, Opencode, Docker, Kubernetes, Azure DevOps, Git, WordPress, AutoCA
 
 **Spoken Languages**  
 English (Native), Mandarin (Native), Japanese (Advanced)
+
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+    <img src="./assets/contribution-snake.svg" alt="A purple snake eating the green squares on my GitHub contribution graph">
+  </picture>
+</p>

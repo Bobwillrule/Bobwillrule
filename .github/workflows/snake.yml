@@ -1,0 +1,63 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/snake.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  animate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check the 72-hour schedule
+        id: cadence
+        run: |
+          # Count UTC days since the Unix epoch so month boundaries never reset the cycle.
+          epoch_day=$(( $(date -u +%s) / 86400 ))
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]] || (( epoch_day % 3 == 0 )); then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out the default branch
+        if: steps.cadence.outputs.due == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate light and dark snakes
+        if: steps.cadence.outputs.due == 'true'
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/contribution-snake.svg?palette=github-light&color_snake=%238250df
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%23bc8cff
+
+      - name: Commit changed animations
+        if: steps.cadence.outputs.due == 'true'
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Both animations are up to date."
+            exit 0
+          fi
+
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "${GITHUB_REPOSITORY_OWNER_ID}+${GITHUB_REPOSITORY_OWNER}@users.noreply.github.com"
+          git commit -m "chore: update contribution snake animation"
+          git pull --rebase origin "$DEFAULT_BRANCH"
+          git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
