@@ -2,11 +2,13 @@
 
 # Hi, I’m Hugo Chen 
 
-** Electrical Engineering Major · Computer Science Minor @ UBC **
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=2000&amp;pause=1500&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;background=00000000&amp;width=340&amp;height=32&amp;lines=Applied+AI;Full-stack+development;Electrical+Engineer;software+engineer;vibecoder&amp;color=BC8CFF">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=24&amp;duration=2000&amp;pause=1500&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;background=00000000&amp;width=340&amp;height=32&amp;lines=Applied+AI;Full-stack+development;Electrical+Engineer;software+engineer;vibecoder&amp;color=8250DF" alt="Applied AI, Full-stack development, Electrical Engineer, software engineer, vibecoder">
+</picture><br>
+<strong>Electrical Engineering Major · Computer Science Minor @ UBC</strong>
 
 I am currently an Electrical Engineering student at UBC with a minor in Computer Science. I love building anything that can make people's (including my) life better and easier. My interests span software engineering, embedded systems, and automation. I enjoy exploring new technologies, tackling complex challenges, and turning ideas into practical tools that make a difference.
-
-`Applied AI` · `Full-stack development` · `Electrical Engineer`
 
 🌐 **[Personal Website](https://hugochen.vercel.app/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/hugochen07/)**
 
