@@ -52,5 +52,5 @@ English (Native), Mandarin (Native), Japanese (Advanced)
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
     <img src="./assets/contribution-snake.svg" alt="A purple snake eating the green squares on my GitHub contribution graph">
-  </picture>
+  </picture><img src="https://komarev.com/ghpvc/?username=Bobwillrule&amp;style=pixel" width="1" height="1" alt="">
 </p>
